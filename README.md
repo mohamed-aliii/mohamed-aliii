@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/Alexandria%2C%20Egypt-0f172a?style=for-the-badge&logo=googlemaps&logoColor=34d399" alt="Location"/>
   <img src="https://img.shields.io/badge/Class%20of%202026-3.8%2F4.0%20CGPA-064e3b?style=for-the-badge" alt="CGPA 3.8/4.0"/>
   <img src="https://img.shields.io/badge/Open%20to-Remote%20%26%20MENA%20Roles-10b981?style=for-the-badge&labelColor=0f172a" alt="Open to Work"/>
+  <img src="https://komarev.com/ghpvc/?username=mohamed-aliii&style=for-the-badge&color=0f172a&labelColor=064e3b&label=VIEWS" alt="Profile Views"/>
 </p>
 
 <!-- Quick Action Links -->
@@ -24,6 +25,8 @@
   <a href="https://www.linkedin.com/in/mohammed-ghoneim/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mohamed.ali.ghonam@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
+
+<sub><b>Currently:</b> Polishing <b>FLORA</b> &amp; <b>FedMamba-SALT</b> federated learning benchmarks &nbsp;·&nbsp; Growing <b>Bookify</b> &nbsp;·&nbsp; Writing <i>Architecting the Backend</i> (27 chapters)</sub>
 
 </div>
 
@@ -49,17 +52,33 @@ availability: Open to full-time AI/ML, Research, & Remote/MENA opportunities
 - 📚 **Open-Source Educator:** Maintaining **75+ AI Engineering notebooks**, **7 System Design tracks**, and writing *Architecting the Backend* (27 chapters)
 - 🏆 **Trained Through:** **ITI**, **Nile University**, **Cellula Technologies**, **NTI (Huawei)**, and **DEPI (Microsoft)**
 
+<div align="center">
+
+```mermaid
+flowchart LR
+    R["Research\nFL · SSL · LoRA · Mamba"] --> G["GenAI & Agents\nRAG · LangGraph · ChromaDB"]
+    G --> S["Systems & MLOps\nFastAPI · Spark · Kafka · Docker"]
+    S --> P["Production Impact\nMedical AI · Edge CV · EdTech"]
+
+    style R fill:#0f172a,stroke:#10b981,stroke-width:2px,color:#f8fafc
+    style G fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#f8fafc
+    style S fill:#0f172a,stroke:#10b981,stroke-width:2px,color:#f8fafc
+    style P fill:#064e3b,stroke:#6ee7b7,stroke-width:2px,color:#f8fafc
+```
+
+</div>
+
 ---
 
 ## 💼 Experience & Research
 
-| Period | Role | Organization | Highlights |
+| Period | Role | Organization | Key Impact |
 |:---|:---|:---|:---|
-| **Jan 2026 – Feb 2026** | **Agentic AI Engineer** *(Training)* | **Information Technology Institute (ITI)** · *Alexandria* | Built production RAG pipelines with **LangChain & FAISS**; fine-tuned open-source LLMs (**Mistral, LLaMA**) for agentic workflows; validated multi-step autonomous agents across **50+ test scenarios**. |
-| **Jul 2025 – Aug 2025** | **AI Researcher** *(Internship)* | **Nile University** · *Giza* | Designed **FedMed** — a federated self-supervised pre-training framework (**BEiT & MAE** + ViT) across **5 medical datasets** (Retina, Derm, COVID-FL, Skin-FL, Chest X-ray). Beat ImageNet supervised baselines by up to **+5.06%** under severe non-IID skew, matching baselines with just **10% labeled data**. |
-| **Jun 2025 – Aug 2025** | **Computer Vision Engineer** *(Internship)* | **Cellula Technologies** · *Cairo* | Shipped three applied CV systems: **Teeth Disease Classification**, real-time **Flood Rapid Mapping** (optical segmentation), and a **Shoplifting Detection** video analytics service. |
-| **May 2025 – Jul 2025** | **Big Data Associate** *(Training)* | **National Telecommunication Institute (NTI / Huawei)** · *Alexandria* | Deployed distributed storage & batch processing with **Hadoop (HDFS, MapReduce, Hive)**, built high-throughput **Apache Spark** pipelines, and implemented multi-node search/analytics with **Elasticsearch**. |
-| **Sep 2024 – Apr 2025** | **Machine Learning Engineer** *(Training)* | **Digital Egypt Pioneers Initiative (DEPI / Microsoft)** · *Alexandria* | Engineered classification & regression models (**CNNs, RNNs, XGBoost**), boosting predictive accuracy by **15%** via systematic tuning, cross-validation, A/B testing, and optimized preprocessing pipelines. |
+| **Jan – Feb 2026** | **Agentic AI Engineer** *(Training)* | **ITI** · *Alexandria* | Production **LangChain + FAISS** RAG pipelines; fine-tuned **Mistral/LLaMA**; validated autonomous agents across **50+ test scenarios**. |
+| **Jul – Aug 2025** | **AI Researcher** *(Internship)* | **Nile University** · *Giza* | Built **FedMed** (federated **BEiT & MAE** + ViT) on **5 medical datasets**: **+5.06%** over ImageNet baselines under non-IID skew with **10% labels**. |
+| **Jun – Aug 2025** | **Computer Vision Engineer** *(Internship)* | **Cellula Technologies** · *Cairo* | Shipped **3 applied CV systems**: Teeth Disease Classifier, real-time Flood Rapid Mapping, and Shoplifting Detection video service. |
+| **May – Jul 2025** | **Big Data Associate** *(Training)* | **NTI (Huawei)** · *Alexandria* | Deployed **Hadoop (HDFS, MapReduce, Hive)**, high-throughput **Apache Spark** pipelines, and multi-node **Elasticsearch**. |
+| **Sep 2024 – Apr 2025** | **ML Engineer** *(Training)* | **DEPI (Microsoft)** · *Alexandria* | Engineered **CNNs, RNNs & XGBoost** models, boosting predictive accuracy by **+15%** via systematic tuning, CV & A/B testing. |
 
 ---
 
@@ -296,6 +315,11 @@ Hybrid **CNN-BiLSTM-Attention** (ResNet + SE blocks) for real-time emotion detec
 
 ## 🏆 Certifications & Training
 
+<details>
+<summary><b>12 Verified Certifications &amp; Programs</b> — DeepLearning.AI ×4 · NVIDIA ×2 · AWS · Huawei–NTI · DEPI/Microsoft · Nile University · Cellula · Fuzetek <i>(click to expand)</i></summary>
+
+<br/>
+
 | Category | Certification / Program | Issuer | Date |
 |:---|:---|:---|:---|
 | **MLOps & Cloud** | MLOps Specialization | DeepLearning.AI | Dec 2025 |
@@ -311,6 +335,8 @@ Hybrid **CNN-BiLSTM-Attention** (ResNet + SE blocks) for real-time emotion detec
 | **Applied Programs** | Microsoft Machine Learning Engineering | DEPI | May 2025 |
 | **Software Engineering** | Software Engineering (SWE) | Fuzetek | Oct 2025 |
 
+</details>
+
 ---
 
 ## 📊 GitHub Analytics
@@ -323,6 +349,19 @@ Hybrid **CNN-BiLSTM-Attention** (ResNet + SE blocks) for real-time emotion detec
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohamed-aliii&hide_border=true&background=0d1117&ring=10b981&fire=34d399&currStreakLabel=6ee7b7&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="GitHub Streak" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohamed-aliii&bg_color=0d1117&color=cbd5e1&line=10b981&point=6ee7b7&area=true&area_color=064e3b&hide_border=true&title_color=10b981&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+
+<br/>
+
+<!-- Requires .github/workflows/snake.yml in mohamed-aliii/mohamed-aliii (output branch) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamed-aliii/mohamed-aliii/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohamed-aliii/mohamed-aliii/output/github-snake.svg" />
+  <img width="95%" alt="Contribution Snake" src="https://raw.githubusercontent.com/mohamed-aliii/mohamed-aliii/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
