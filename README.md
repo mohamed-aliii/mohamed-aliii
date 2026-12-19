@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://mohamed-ghoniem.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=34D399&center=true&vCenter=true&width=780&lines=Building+AI+that+works+in+production%2C+not+just+notebooks;End-End+Systems+%26+SSL+for+Medical+Imaging;RAG+%2B+Multi-Step+Agentic+AI+%26+Arabic+%2F+MENA+Focus;Authoring+AI+Engineering+%26+System+Design+Curricula;B.Sc.+Computer+%26+Data+Science+%C2%B7+3.8%2F4.0+CGPA" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=34D399&center=true&vCenter=true&width=780&lines=Building+AI+that+works+in+production%2C+not+just+notebooks;Federated+Learning+%26+SSL+for+Medical+Imaging;RAG+%2B+Multi-Step+Agentic+AI+%26+Arabic+%2F+MENA+Focus;Authoring+AI+Engineering+%26+System+Design+Curricula;B.Sc.+Computer+%26+Data+Science+%C2%B7+3.8%2F4.0+CGPA" alt="Typing SVG" />
 </a>
 
 <br/>
